@@ -1,0 +1,10 @@
+.git
+.venv
+.github
+.pytest_cache
+.ruff_cache
+.coverage
+tests
+samples
+scripts
+reports

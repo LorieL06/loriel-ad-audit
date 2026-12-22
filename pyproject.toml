@@ -40,6 +40,7 @@ where = ["src"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "--cov=ad_audit --cov-report=term-missing"
+filterwarnings = ["ignore::DeprecationWarning:ldap3.*"]
 
 [tool.coverage.run]
 branch = true

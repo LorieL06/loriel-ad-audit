@@ -136,13 +136,13 @@ def test_load_paths_folder_and_errors(tmp_path):
         load_paths([tmp_path / "missing.json"])
     empty = tmp_path / "empty"
     empty.mkdir()
-    with pytest.raises(InputError, match="no .ldif or .json"):
+    with pytest.raises(InputError, match=r"no \.ldif or \.json"):
         load_paths([empty])
     (empty / "only-ou.ldif").write_text("dn: OU=x,DC=a\nobjectClass: organizationalUnit\n", encoding="utf-8")
     with pytest.raises(InputError, match="no users, groups or computers"):
         load_paths([empty])
     (empty / "broken.ldif").write_text("cn: x\n", encoding="utf-8")
-    with pytest.raises(InputError, match="broken.ldif: line 1"):
+    with pytest.raises(InputError, match=r"broken\.ldif: line 1"):
         load_paths([empty])
 
 
@@ -170,7 +170,12 @@ def test_load_text_sniffs_json_without_extension():
 
 def test_duplicate_objects_are_merged():
     directory = Directory()
-    load_text('[{"DistinguishedName": "CN=a,DC=x", "ObjectClass": "user", "MemberOf": ["CN=g1,DC=x"]}]', "a", directory, ".json")
+    load_text(
+        '[{"DistinguishedName": "CN=a,DC=x", "ObjectClass": "user", "MemberOf": ["CN=g1,DC=x"]}]',
+        "a",
+        directory,
+        ".json",
+    )
     load_text(
         '[{"DistinguishedName": "cn=A,dc=x", "ObjectClass": "user", "MemberOf": ["CN=g2,DC=x"], "adminCount": 1}]',
         "b",

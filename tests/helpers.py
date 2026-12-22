@@ -1,8 +1,6 @@
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
-import pytest
-
 from ad_audit.checks import Context, Thresholds, run_checks
 from ad_audit.model import Directory, Principal
 from ad_audit.uac import UAC
@@ -18,7 +16,9 @@ def days_ago(days: int) -> datetime:
     return AS_OF - timedelta(days=days)
 
 
-def principal(sam: str, kind: str = "user", uac: int = UAC.NORMAL_ACCOUNT, rid: int | None = None, **fields) -> Principal:
+def principal(
+    sam: str, kind: str = "user", uac: int = UAC.NORMAL_ACCOUNT, rid: int | None = None, **fields
+) -> Principal:
     container = "OU=Groups" if kind == "group" else "OU=Test"
     if kind == "group":
         uac = 0
@@ -42,8 +42,3 @@ def directory(*principals: Principal) -> Directory:
 def findings_for(check_id: str, *principals: Principal, thresholds: Thresholds | None = None):
     ctx = Context(directory(*principals), AS_OF, thresholds or Thresholds())
     return run_checks(ctx, only=[check_id])
-
-
-@pytest.fixture
-def as_of() -> datetime:
-    return AS_OF

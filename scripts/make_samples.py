@@ -19,7 +19,19 @@ DC = UAC.SERVER_TRUST_ACCOUNT | UAC.TRUSTED_FOR_DELEGATION
 
 USERS = [
     ("Administrator", "Administrator", "CN=Users", 500, N | UAC.DONT_EXPIRE_PASSWORD, [], 1, 610, 2400, 1, []),
-    ("Guest", "Guest", "CN=Users", 501, N | D | UAC.PASSWD_NOTREQD | UAC.DONT_EXPIRE_PASSWORD, [], None, None, 2400, None, []),
+    (
+        "Guest",
+        "Guest",
+        "CN=Users",
+        501,
+        N | D | UAC.PASSWD_NOTREQD | UAC.DONT_EXPIRE_PASSWORD,
+        [],
+        None,
+        None,
+        2400,
+        None,
+        [],
+    ),
     ("krbtgt", "krbtgt", "CN=Users", 502, N | D, [], None, 1384, 2400, 1, []),
     ("Ayşe Yılmaz", "ayse.yilmaz", "OU=Staff", 1103, N, [], 2, 40, 900, None, []),
     ("Mehmet Demir", "mehmet.demir", "OU=Staff", 1104, N, [], 1, 75, 820, None, []),
@@ -29,15 +41,84 @@ USERS = [
     ("Ahmet Koç (admin)", "adm.akoc", "OU=Admins", 1108, N, [], 3, 200, 700, 1, []),
     ("Emre Aydın (admin)", "adm.eaydin", "OU=Admins", 1109, N | UAC.NOT_DELEGATED, [], 6, 90, 1100, 1, []),
     ("Burak Şen", "ops.bsen", "OU=Admins", 1110, N, [], 4, 150, 450, 1, []),
-    ("SQL Service", "svc.sql", "OU=Service Accounts", 1111, N | UAC.DONT_EXPIRE_PASSWORD,
-     ["MSSQLSvc/sql01.corp.example:1433", "MSSQLSvc/sql01.corp.example"], 1, 1180, 1500, None, []),
-    ("Backup Service", "svc.backup", "OU=Service Accounts", 1112, N | UAC.DONT_EXPIRE_PASSWORD,
-     ["backupagent/bkp01.corp.example"], 1, 800, 1300, 1, []),
-    ("Intranet Web", "svc.web", "OU=Service Accounts", 1113, N | UAC.TRUSTED_TO_AUTH_FOR_DELEGATION,
-     ["HTTP/intranet.corp.example"], 1, 200, 1000, None, ["cifs/dc01.corp.example", "cifs/DC01"]),
-    ("Monitoring", "svc.monitor", "OU=Service Accounts", 1114, N | UAC.TRUSTED_FOR_DELEGATION, [], 1, 300, 900, None, []),
-    ("Legacy Scanner", "legacy.scanner", "OU=Service Accounts", 1115, N | UAC.DONT_REQ_PREAUTH, [], 12, 260, 1600, None, []),
-    ("Reporting App", "app.reporting", "OU=Service Accounts", 1116, N | UAC.ENCRYPTED_TEXT_PWD_ALLOWED, [], 2, 100, 700, None, []),
+    (
+        "SQL Service",
+        "svc.sql",
+        "OU=Service Accounts",
+        1111,
+        N | UAC.DONT_EXPIRE_PASSWORD,
+        ["MSSQLSvc/sql01.corp.example:1433", "MSSQLSvc/sql01.corp.example"],
+        1,
+        1180,
+        1500,
+        None,
+        [],
+    ),
+    (
+        "Backup Service",
+        "svc.backup",
+        "OU=Service Accounts",
+        1112,
+        N | UAC.DONT_EXPIRE_PASSWORD,
+        ["backupagent/bkp01.corp.example"],
+        1,
+        800,
+        1300,
+        1,
+        [],
+    ),
+    (
+        "Intranet Web",
+        "svc.web",
+        "OU=Service Accounts",
+        1113,
+        N | UAC.TRUSTED_TO_AUTH_FOR_DELEGATION,
+        ["HTTP/intranet.corp.example"],
+        1,
+        200,
+        1000,
+        None,
+        ["cifs/dc01.corp.example", "cifs/DC01"],
+    ),
+    (
+        "Monitoring",
+        "svc.monitor",
+        "OU=Service Accounts",
+        1114,
+        N | UAC.TRUSTED_FOR_DELEGATION,
+        [],
+        1,
+        300,
+        900,
+        None,
+        [],
+    ),
+    (
+        "Legacy Scanner",
+        "legacy.scanner",
+        "OU=Service Accounts",
+        1115,
+        N | UAC.DONT_REQ_PREAUTH,
+        [],
+        12,
+        260,
+        1600,
+        None,
+        [],
+    ),
+    (
+        "Reporting App",
+        "app.reporting",
+        "OU=Service Accounts",
+        1116,
+        N | UAC.ENCRYPTED_TEXT_PWD_ALLOWED,
+        [],
+        2,
+        100,
+        700,
+        None,
+        [],
+    ),
     ("Stajyer Hesap", "temp.intern", "OU=Staff", 1117, N | UAC.PASSWD_NOTREQD, [], None, None, 400, None, []),
     ("Hakan Şahin", "hakan.sahin", "OU=Contractors", 1118, N, [], 190, 560, 1200, None, []),
     ("Selin Arslan", "selin.arslan", "OU=Staff", 1119, N, [], 2, 60, 1400, 1, []),
@@ -50,7 +131,17 @@ COMPUTERS = [
     ("DC01", "OU=Domain Controllers", 1000, DC, "Windows Server 2022 Datacenter", "10.0 (20348)", 1, 516, []),
     ("DC02", "OU=Domain Controllers", 1001, DC, "Windows Server 2025 Datacenter", "10.0 (26100)", 1, 516, []),
     ("SQL01", "OU=Servers", 1200, WS, "Windows Server 2019 Standard", "10.0 (17763)", 1, 515, []),
-    ("APP02", "OU=Servers", 1201, WS | UAC.TRUSTED_FOR_DELEGATION, "Windows Server 2016 Standard", "10.0 (14393)", 2, 515, []),
+    (
+        "APP02",
+        "OU=Servers",
+        1201,
+        WS | UAC.TRUSTED_FOR_DELEGATION,
+        "Windows Server 2016 Standard",
+        "10.0 (14393)",
+        2,
+        515,
+        [],
+    ),
     ("FILE-OLD", "OU=Servers", 1202, WS, "Windows Server 2008 R2 Standard", "6.1 (7601)", 4, 515, []),
     ("WEB01", "OU=Servers", 1203, WS, "Windows Server 2012 R2 Standard", "6.3 (9600)", 1, 515, []),
     ("WS-0142", "OU=Workstations", 1204, WS, "Windows 11 Pro", "10.0 (26100)", 1, 515, []),
@@ -60,16 +151,20 @@ COMPUTERS = [
 ]
 
 GROUPS = [
-    ("Domain Admins", "CN=Users", f"{DOMAIN_SID}-512", 1,
-     ["u:Administrator", "u:adm.zkaya", "g:IT-Tier0", "u:adm.old"]),
+    (
+        "Domain Admins",
+        "CN=Users",
+        f"{DOMAIN_SID}-512",
+        1,
+        ["u:Administrator", "u:adm.zkaya", "g:IT-Tier0", "u:adm.old"],
+    ),
     ("Enterprise Admins", "CN=Users", f"{DOMAIN_SID}-519", 1, ["u:adm.eaydin"]),
     ("Schema Admins", "CN=Users", f"{DOMAIN_SID}-518", 1, ["u:Administrator"]),
     ("Domain Users", "CN=Users", f"{DOMAIN_SID}-513", None, []),
     ("Domain Computers", "CN=Users", f"{DOMAIN_SID}-515", None, []),
     ("Domain Controllers", "CN=Users", f"{DOMAIN_SID}-516", 1, []),
     ("Protected Users", "CN=Users", f"{DOMAIN_SID}-525", None, ["u:adm.zkaya"]),
-    ("Administrators", "CN=Builtin", "S-1-5-32-544", 1,
-     ["u:Administrator", "g:Domain Admins", "g:Enterprise Admins"]),
+    ("Administrators", "CN=Builtin", "S-1-5-32-544", 1, ["u:Administrator", "g:Domain Admins", "g:Enterprise Admins"]),
     ("Account Operators", "CN=Builtin", "S-1-5-32-548", 1, ["u:help.desk1"]),
     ("Backup Operators", "CN=Builtin", "S-1-5-32-551", 1, ["u:svc.backup"]),
     ("Print Operators", "CN=Builtin", "S-1-5-32-550", 1, []),
@@ -90,23 +185,54 @@ def build():
     objects = {}
     for cn, sam, container, rid, uac, spns, logon, pwd, created, admin, delegate in USERS:
         objects[f"u:{sam}"] = {
-            "kind": "user", "dn": f"CN={cn},{container},{BASE}", "cn": cn, "sam": sam,
-            "sid": f"{DOMAIN_SID}-{rid}", "uac": int(uac), "spns": spns, "logon": ago(logon),
-            "pwd": None if pwd is None else (0 if pwd == 0 else ago(pwd)), "created": ago(created),
-            "admin": admin, "delegate": delegate, "pgid": 513, "member_of": [], "members": [],
+            "kind": "user",
+            "dn": f"CN={cn},{container},{BASE}",
+            "cn": cn,
+            "sam": sam,
+            "sid": f"{DOMAIN_SID}-{rid}",
+            "uac": int(uac),
+            "spns": spns,
+            "logon": ago(logon),
+            "pwd": None if pwd is None else (0 if pwd == 0 else ago(pwd)),
+            "created": ago(created),
+            "admin": admin,
+            "delegate": delegate,
+            "pgid": 513,
+            "member_of": [],
+            "members": [],
         }
     for name, container, rid, uac, os_name, os_version, logon, pgid, delegate in COMPUTERS:
         objects[f"c:{name}"] = {
-            "kind": "computer", "dn": f"CN={name},{container},{BASE}", "cn": name, "sam": f"{name}$",
-            "sid": f"{DOMAIN_SID}-{rid}", "uac": int(uac), "spns": [f"HOST/{name.lower()}.corp.example", f"HOST/{name}"],
-            "logon": ago(logon), "pwd": ago(min(logon, 25)), "created": ago(1500), "admin": None,
-            "delegate": delegate, "pgid": pgid, "os": os_name, "os_version": os_version,
-            "dns": f"{name.lower()}.corp.example", "member_of": [], "members": [],
+            "kind": "computer",
+            "dn": f"CN={name},{container},{BASE}",
+            "cn": name,
+            "sam": f"{name}$",
+            "sid": f"{DOMAIN_SID}-{rid}",
+            "uac": int(uac),
+            "spns": [f"HOST/{name.lower()}.corp.example", f"HOST/{name}"],
+            "logon": ago(logon),
+            "pwd": ago(min(logon, 25)),
+            "created": ago(1500),
+            "admin": None,
+            "delegate": delegate,
+            "pgid": pgid,
+            "os": os_name,
+            "os_version": os_version,
+            "dns": f"{name.lower()}.corp.example",
+            "member_of": [],
+            "members": [],
         }
     for name, container, sid, admin, _ in GROUPS:
         objects[f"g:{name}"] = {
-            "kind": "group", "dn": f"CN={name},{container},{BASE}", "cn": name, "sam": name, "sid": sid,
-            "admin": admin, "created": ago(2400), "member_of": [], "members": [],
+            "kind": "group",
+            "dn": f"CN={name},{container},{BASE}",
+            "cn": name,
+            "sam": name,
+            "sid": sid,
+            "admin": admin,
+            "created": ago(2400),
+            "member_of": [],
+            "members": [],
         }
     for name, _, _, _, members in GROUPS:
         group = objects[f"g:{name}"]
@@ -197,18 +323,22 @@ def write_native(objects):
             record["member"] = obj["members"]
             sections["groups"].append(record)
             continue
-        record.update({
-            "userAccountControl": obj["uac"],
-            "primaryGroupID": obj["pgid"],
-            "servicePrincipalName": obj["spns"],
-            "memberOf": obj["member_of"],
-            "lastLogonTimestamp": iso(obj["logon"]),
-            "pwdLastSet": 0 if obj["pwd"] == 0 else iso(obj["pwd"]),
-        })
+        record.update(
+            {
+                "userAccountControl": obj["uac"],
+                "primaryGroupID": obj["pgid"],
+                "servicePrincipalName": obj["spns"],
+                "memberOf": obj["member_of"],
+                "lastLogonTimestamp": iso(obj["logon"]),
+                "pwdLastSet": 0 if obj["pwd"] == 0 else iso(obj["pwd"]),
+            }
+        )
         if obj["delegate"]:
             record["msDS-AllowedToDelegateTo"] = obj["delegate"]
         if obj["kind"] == "computer":
-            record.update({"operatingSystem": obj["os"], "operatingSystemVersion": obj["os_version"], "dNSHostName": obj["dns"]})
+            record.update(
+                {"operatingSystem": obj["os"], "operatingSystemVersion": obj["os_version"], "dNSHostName": obj["dns"]}
+            )
             sections["computers"].append(record)
         else:
             sections["users"].append(record)
@@ -246,28 +376,35 @@ def write_powershell(objects):
             record.update({"GroupCategory": 1, "GroupScope": 1, "Members": obj["members"], "member": obj["members"]})
         else:
             uac = UAC(obj["uac"])
-            record.update({
-                "Enabled": not uac & UAC.ACCOUNTDISABLE,
-                "userAccountControl": obj["uac"],
-                "primaryGroupID": obj["pgid"],
-                "servicePrincipalName": obj["spns"],
-                "ServicePrincipalNames": obj["spns"],
-                "MemberOf": obj["member_of"],
-                "lastLogonTimestamp": datetime_to_filetime(obj["logon"]) if obj["logon"] else None,
-                "LastLogonDate": ps_date(obj["logon"]),
-                "pwdLastSet": 0 if obj["pwd"] == 0 else (datetime_to_filetime(obj["pwd"]) if obj["pwd"] else None),
-                "PasswordLastSet": None if obj["pwd"] in (0, None) else ps_date(obj["pwd"]),
-                "PasswordNeverExpires": bool(uac & UAC.DONT_EXPIRE_PASSWORD),
-                "PasswordNotRequired": bool(uac & UAC.PASSWD_NOTREQD),
-                "DoesNotRequirePreAuth": bool(uac & UAC.DONT_REQ_PREAUTH),
-                "TrustedForDelegation": bool(uac & UAC.TRUSTED_FOR_DELEGATION),
-                "TrustedToAuthForDelegation": bool(uac & UAC.TRUSTED_TO_AUTH_FOR_DELEGATION),
-                "AccountNotDelegated": bool(uac & UAC.NOT_DELEGATED),
-                "msDS-AllowedToDelegateTo": obj["delegate"],
-            })
+            record.update(
+                {
+                    "Enabled": not uac & UAC.ACCOUNTDISABLE,
+                    "userAccountControl": obj["uac"],
+                    "primaryGroupID": obj["pgid"],
+                    "servicePrincipalName": obj["spns"],
+                    "ServicePrincipalNames": obj["spns"],
+                    "MemberOf": obj["member_of"],
+                    "lastLogonTimestamp": datetime_to_filetime(obj["logon"]) if obj["logon"] else None,
+                    "LastLogonDate": ps_date(obj["logon"]),
+                    "pwdLastSet": 0 if obj["pwd"] == 0 else (datetime_to_filetime(obj["pwd"]) if obj["pwd"] else None),
+                    "PasswordLastSet": None if obj["pwd"] in (0, None) else ps_date(obj["pwd"]),
+                    "PasswordNeverExpires": bool(uac & UAC.DONT_EXPIRE_PASSWORD),
+                    "PasswordNotRequired": bool(uac & UAC.PASSWD_NOTREQD),
+                    "DoesNotRequirePreAuth": bool(uac & UAC.DONT_REQ_PREAUTH),
+                    "TrustedForDelegation": bool(uac & UAC.TRUSTED_FOR_DELEGATION),
+                    "TrustedToAuthForDelegation": bool(uac & UAC.TRUSTED_TO_AUTH_FOR_DELEGATION),
+                    "AccountNotDelegated": bool(uac & UAC.NOT_DELEGATED),
+                    "msDS-AllowedToDelegateTo": obj["delegate"],
+                }
+            )
             if obj["kind"] == "computer":
-                record.update({"OperatingSystem": obj["os"], "OperatingSystemVersion": obj["os_version"],
-                               "DNSHostName": obj["dns"]})
+                record.update(
+                    {
+                        "OperatingSystem": obj["os"],
+                        "OperatingSystemVersion": obj["os_version"],
+                        "DNSHostName": obj["dns"],
+                    }
+                )
             else:
                 record["UserPrincipalName"] = f"{obj['sam']}@corp.example"
         record["PropertyNames"] = sorted(record)

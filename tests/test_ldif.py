@@ -45,6 +45,22 @@ def test_non_utf8_base64_stays_bytes():
     assert parse_ldif(f"dn: CN=x\nphoto:: {raw}\n")[0]["photo"] == [b"\xff\xfe"]
 
 
+def test_ldapsearch_footer_and_referrals_are_skipped():
+    text = (
+        "# extended LDIF\n"
+        "dn: CN=x,DC=a\n"
+        "cn: x\n"
+        "\n"
+        "# search reference\n"
+        "ref: ldap://ForestDnsZones.corp.example/DC=ForestDnsZones,DC=corp,DC=example\n"
+        "\n"
+        "# search result\n"
+        "search: 2\n"
+        "result: 0 Success\n"
+    )
+    assert parse_ldif(text) == [{"dn": ["CN=x,DC=a"], "cn": ["x"]}]
+
+
 def test_comments_and_crlf():
     entries = parse_ldif("# export\r\ndn: CN=x\r\n# note\r\ncn: x\r\n")
     assert entries == [{"dn": ["CN=x"], "cn": ["x"]}]

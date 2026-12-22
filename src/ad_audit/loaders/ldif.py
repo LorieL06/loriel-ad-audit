@@ -5,6 +5,7 @@ from collections.abc import Iterator
 from ..errors import InputError
 
 BINARY_ATTRIBUTES = {"objectsid", "objectguid", "msds-generationid", "usercertificate"}
+TOOL_BLOCKS = {"search", "result", "ref"}
 
 
 def _logical_lines(text: str) -> Iterator[tuple[int, str]]:
@@ -43,11 +44,13 @@ def parse_ldif(text: str) -> list[dict[str, list[object]]]:
         text = text[1:]
     entries: list[dict[str, list[object]]] = []
     current: dict[str, list[object]] | None = None
+    skipping = False
     for number, line in _logical_lines(text):
         if not line.strip():
             current = None
+            skipping = False
             continue
-        if line.startswith("#"):
+        if line.startswith("#") or skipping:
             continue
         if ":" not in line:
             raise InputError(f"line {number}: expected 'attribute: value'")
@@ -62,6 +65,9 @@ def parse_ldif(text: str) -> list[dict[str, list[object]]]:
             raise InputError(f"line {number}: empty attribute name")
         if current is None:
             if key == "version":
+                continue
+            if key in TOOL_BLOCKS:
+                skipping = True
                 continue
             if key != "dn":
                 raise InputError(f"line {number}: entry must start with dn:")

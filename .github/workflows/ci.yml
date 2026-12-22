@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: lint + test (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Ruff lint
+        run: ruff check .
+
+      - name: Ruff format
+        run: ruff format --check .
+
+      - name: Pytest
+        run: pytest
+
+      - name: Smoke test on the sample domain
+        run: |
+          ad-audit checks
+          ad-audit scan -i samples/corp-example.ldif --as-of 2026-12-22 --fail-on never
+          ad-audit scan -i samples/powershell --as-of 2026-12-22 -f md -o report.md --fail-on never
+          test -s report.md
+          if ad-audit scan -i samples/corp-example.json --as-of 2026-12-22 -f json > /dev/null; then exit 1; fi

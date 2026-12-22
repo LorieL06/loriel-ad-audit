@@ -1,0 +1,680 @@
+[
+    {
+        "DistinguishedName": "CN=Domain Admins,CN=Users,DC=corp,DC=example",
+        "Name": "Domain Admins",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "Domain Admins",
+        "SID": {
+            "BinaryLength": 28,
+            "AccountDomainSid": {
+                "BinaryLength": 24,
+                "AccountDomainSid": null,
+                "Value": "S-1-5-21-3623811015-3361044348-30300820"
+            },
+            "Value": "S-1-5-21-3623811015-3361044348-30300820-512"
+        },
+        "adminCount": 1,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [
+            "CN=Administrator,CN=Users,DC=corp,DC=example",
+            "CN=Zeynep Kaya (admin),OU=Admins,DC=corp,DC=example",
+            "CN=IT-Tier0,OU=Groups,DC=corp,DC=example",
+            "CN=Old Admin,OU=Admins,DC=corp,DC=example"
+        ],
+        "member": [
+            "CN=Administrator,CN=Users,DC=corp,DC=example",
+            "CN=Zeynep Kaya (admin),OU=Admins,DC=corp,DC=example",
+            "CN=IT-Tier0,OU=Groups,DC=corp,DC=example",
+            "CN=Old Admin,OU=Admins,DC=corp,DC=example"
+        ],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    },
+    {
+        "DistinguishedName": "CN=Enterprise Admins,CN=Users,DC=corp,DC=example",
+        "Name": "Enterprise Admins",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "Enterprise Admins",
+        "SID": {
+            "BinaryLength": 28,
+            "AccountDomainSid": {
+                "BinaryLength": 24,
+                "AccountDomainSid": null,
+                "Value": "S-1-5-21-3623811015-3361044348-30300820"
+            },
+            "Value": "S-1-5-21-3623811015-3361044348-30300820-519"
+        },
+        "adminCount": 1,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [
+            "CN=Emre Aydın (admin),OU=Admins,DC=corp,DC=example"
+        ],
+        "member": [
+            "CN=Emre Aydın (admin),OU=Admins,DC=corp,DC=example"
+        ],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    },
+    {
+        "DistinguishedName": "CN=Schema Admins,CN=Users,DC=corp,DC=example",
+        "Name": "Schema Admins",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "Schema Admins",
+        "SID": {
+            "BinaryLength": 28,
+            "AccountDomainSid": {
+                "BinaryLength": 24,
+                "AccountDomainSid": null,
+                "Value": "S-1-5-21-3623811015-3361044348-30300820"
+            },
+            "Value": "S-1-5-21-3623811015-3361044348-30300820-518"
+        },
+        "adminCount": 1,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [
+            "CN=Administrator,CN=Users,DC=corp,DC=example"
+        ],
+        "member": [
+            "CN=Administrator,CN=Users,DC=corp,DC=example"
+        ],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    },
+    {
+        "DistinguishedName": "CN=Domain Users,CN=Users,DC=corp,DC=example",
+        "Name": "Domain Users",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "Domain Users",
+        "SID": {
+            "BinaryLength": 28,
+            "AccountDomainSid": {
+                "BinaryLength": 24,
+                "AccountDomainSid": null,
+                "Value": "S-1-5-21-3623811015-3361044348-30300820"
+            },
+            "Value": "S-1-5-21-3623811015-3361044348-30300820-513"
+        },
+        "adminCount": null,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [],
+        "member": [],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    },
+    {
+        "DistinguishedName": "CN=Domain Computers,CN=Users,DC=corp,DC=example",
+        "Name": "Domain Computers",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "Domain Computers",
+        "SID": {
+            "BinaryLength": 28,
+            "AccountDomainSid": {
+                "BinaryLength": 24,
+                "AccountDomainSid": null,
+                "Value": "S-1-5-21-3623811015-3361044348-30300820"
+            },
+            "Value": "S-1-5-21-3623811015-3361044348-30300820-515"
+        },
+        "adminCount": null,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [],
+        "member": [],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    },
+    {
+        "DistinguishedName": "CN=Domain Controllers,CN=Users,DC=corp,DC=example",
+        "Name": "Domain Controllers",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "Domain Controllers",
+        "SID": {
+            "BinaryLength": 28,
+            "AccountDomainSid": {
+                "BinaryLength": 24,
+                "AccountDomainSid": null,
+                "Value": "S-1-5-21-3623811015-3361044348-30300820"
+            },
+            "Value": "S-1-5-21-3623811015-3361044348-30300820-516"
+        },
+        "adminCount": 1,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [],
+        "member": [],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    },
+    {
+        "DistinguishedName": "CN=Protected Users,CN=Users,DC=corp,DC=example",
+        "Name": "Protected Users",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "Protected Users",
+        "SID": {
+            "BinaryLength": 28,
+            "AccountDomainSid": {
+                "BinaryLength": 24,
+                "AccountDomainSid": null,
+                "Value": "S-1-5-21-3623811015-3361044348-30300820"
+            },
+            "Value": "S-1-5-21-3623811015-3361044348-30300820-525"
+        },
+        "adminCount": null,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [
+            "CN=Zeynep Kaya (admin),OU=Admins,DC=corp,DC=example"
+        ],
+        "member": [
+            "CN=Zeynep Kaya (admin),OU=Admins,DC=corp,DC=example"
+        ],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    },
+    {
+        "DistinguishedName": "CN=Administrators,CN=Builtin,DC=corp,DC=example",
+        "Name": "Administrators",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "Administrators",
+        "SID": {
+            "BinaryLength": 16,
+            "AccountDomainSid": null,
+            "Value": "S-1-5-32-544"
+        },
+        "adminCount": 1,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [
+            "CN=Administrator,CN=Users,DC=corp,DC=example",
+            "CN=Domain Admins,CN=Users,DC=corp,DC=example",
+            "CN=Enterprise Admins,CN=Users,DC=corp,DC=example"
+        ],
+        "member": [
+            "CN=Administrator,CN=Users,DC=corp,DC=example",
+            "CN=Domain Admins,CN=Users,DC=corp,DC=example",
+            "CN=Enterprise Admins,CN=Users,DC=corp,DC=example"
+        ],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    },
+    {
+        "DistinguishedName": "CN=Account Operators,CN=Builtin,DC=corp,DC=example",
+        "Name": "Account Operators",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "Account Operators",
+        "SID": {
+            "BinaryLength": 16,
+            "AccountDomainSid": null,
+            "Value": "S-1-5-32-548"
+        },
+        "adminCount": 1,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [
+            "CN=Helpdesk 1,OU=IT,DC=corp,DC=example"
+        ],
+        "member": [
+            "CN=Helpdesk 1,OU=IT,DC=corp,DC=example"
+        ],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    },
+    {
+        "DistinguishedName": "CN=Backup Operators,CN=Builtin,DC=corp,DC=example",
+        "Name": "Backup Operators",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "Backup Operators",
+        "SID": {
+            "BinaryLength": 16,
+            "AccountDomainSid": null,
+            "Value": "S-1-5-32-551"
+        },
+        "adminCount": 1,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [
+            "CN=Backup Service,OU=Service Accounts,DC=corp,DC=example"
+        ],
+        "member": [
+            "CN=Backup Service,OU=Service Accounts,DC=corp,DC=example"
+        ],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    },
+    {
+        "DistinguishedName": "CN=Print Operators,CN=Builtin,DC=corp,DC=example",
+        "Name": "Print Operators",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "Print Operators",
+        "SID": {
+            "BinaryLength": 16,
+            "AccountDomainSid": null,
+            "Value": "S-1-5-32-550"
+        },
+        "adminCount": 1,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [],
+        "member": [],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    },
+    {
+        "DistinguishedName": "CN=IT-Tier0,OU=Groups,DC=corp,DC=example",
+        "Name": "IT-Tier0",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "IT-Tier0",
+        "SID": {
+            "BinaryLength": 28,
+            "AccountDomainSid": {
+                "BinaryLength": 24,
+                "AccountDomainSid": null,
+                "Value": "S-1-5-21-3623811015-3361044348-30300820"
+            },
+            "Value": "S-1-5-21-3623811015-3361044348-30300820-1300"
+        },
+        "adminCount": 1,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [
+            "CN=Ahmet Koç (admin),OU=Admins,DC=corp,DC=example",
+            "CN=Tier0-Ops,OU=Groups,DC=corp,DC=example"
+        ],
+        "member": [
+            "CN=Ahmet Koç (admin),OU=Admins,DC=corp,DC=example",
+            "CN=Tier0-Ops,OU=Groups,DC=corp,DC=example"
+        ],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    },
+    {
+        "DistinguishedName": "CN=Tier0-Ops,OU=Groups,DC=corp,DC=example",
+        "Name": "Tier0-Ops",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "Tier0-Ops",
+        "SID": {
+            "BinaryLength": 28,
+            "AccountDomainSid": {
+                "BinaryLength": 24,
+                "AccountDomainSid": null,
+                "Value": "S-1-5-21-3623811015-3361044348-30300820"
+            },
+            "Value": "S-1-5-21-3623811015-3361044348-30300820-1301"
+        },
+        "adminCount": 1,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [
+            "CN=IT-Tier0,OU=Groups,DC=corp,DC=example",
+            "CN=Burak Şen,OU=Admins,DC=corp,DC=example"
+        ],
+        "member": [
+            "CN=IT-Tier0,OU=Groups,DC=corp,DC=example",
+            "CN=Burak Şen,OU=Admins,DC=corp,DC=example"
+        ],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    },
+    {
+        "DistinguishedName": "CN=Sales,OU=Groups,DC=corp,DC=example",
+        "Name": "Sales",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "Sales",
+        "SID": {
+            "BinaryLength": 28,
+            "AccountDomainSid": {
+                "BinaryLength": 24,
+                "AccountDomainSid": null,
+                "Value": "S-1-5-21-3623811015-3361044348-30300820"
+            },
+            "Value": "S-1-5-21-3623811015-3361044348-30300820-1302"
+        },
+        "adminCount": null,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [
+            "CN=Ayşe Yılmaz,OU=Staff,DC=corp,DC=example",
+            "CN=Mehmet Demir,OU=Staff,DC=corp,DC=example",
+            "CN=Deniz Yurt,OU=Staff,DC=corp,DC=example"
+        ],
+        "member": [
+            "CN=Ayşe Yılmaz,OU=Staff,DC=corp,DC=example",
+            "CN=Mehmet Demir,OU=Staff,DC=corp,DC=example",
+            "CN=Deniz Yurt,OU=Staff,DC=corp,DC=example"
+        ],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    },
+    {
+        "DistinguishedName": "CN=SQL Admins,OU=Groups,DC=corp,DC=example",
+        "Name": "SQL Admins",
+        "ObjectClass": "group",
+        "ObjectGUID": null,
+        "SamAccountName": "SQL Admins",
+        "SID": {
+            "BinaryLength": 28,
+            "AccountDomainSid": {
+                "BinaryLength": 24,
+                "AccountDomainSid": null,
+                "Value": "S-1-5-21-3623811015-3361044348-30300820"
+            },
+            "Value": "S-1-5-21-3623811015-3361044348-30300820-1303"
+        },
+        "adminCount": null,
+        "whenCreated": "/Date(1590558180000)/",
+        "Created": "/Date(1590558180000)/",
+        "GroupCategory": 1,
+        "GroupScope": 1,
+        "Members": [
+            "CN=SQL Service,OU=Service Accounts,DC=corp,DC=example",
+            "CN=Can Öztürk,OU=Staff,DC=corp,DC=example"
+        ],
+        "member": [
+            "CN=SQL Service,OU=Service Accounts,DC=corp,DC=example",
+            "CN=Can Öztürk,OU=Staff,DC=corp,DC=example"
+        ],
+        "PropertyNames": [
+            "Created",
+            "DistinguishedName",
+            "GroupCategory",
+            "GroupScope",
+            "Members",
+            "Name",
+            "ObjectClass",
+            "ObjectGUID",
+            "SID",
+            "SamAccountName",
+            "adminCount",
+            "member",
+            "whenCreated"
+        ],
+        "AddedProperties": [],
+        "RemovedProperties": [],
+        "ModifiedProperties": [],
+        "PropertyCount": 13
+    }
+]

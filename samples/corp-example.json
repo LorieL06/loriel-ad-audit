@@ -1,0 +1,711 @@
+{
+  "domain": "corp.example",
+  "exported_at": "2026-12-22T09:00:00Z",
+  "users": [
+    {
+      "distinguishedName": "CN=Administrator,CN=Users,DC=corp,DC=example",
+      "sAMAccountName": "Administrator",
+      "name": "Administrator",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-500",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "adminCount": 1,
+      "userAccountControl": 66048,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [
+        "CN=Domain Admins,CN=Users,DC=corp,DC=example",
+        "CN=Schema Admins,CN=Users,DC=corp,DC=example",
+        "CN=Administrators,CN=Builtin,DC=corp,DC=example"
+      ],
+      "lastLogonTimestamp": "2026-12-21T05:43:00Z",
+      "pwdLastSet": "2025-04-21T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Guest,CN=Users,DC=corp,DC=example",
+      "sAMAccountName": "Guest",
+      "name": "Guest",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-501",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "userAccountControl": 66082,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [],
+      "lastLogonTimestamp": null,
+      "pwdLastSet": null
+    },
+    {
+      "distinguishedName": "CN=krbtgt,CN=Users,DC=corp,DC=example",
+      "sAMAccountName": "krbtgt",
+      "name": "krbtgt",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-502",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "adminCount": 1,
+      "userAccountControl": 514,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [],
+      "lastLogonTimestamp": null,
+      "pwdLastSet": "2023-03-09T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Ayşe Yılmaz,OU=Staff,DC=corp,DC=example",
+      "sAMAccountName": "ayse.yilmaz",
+      "name": "Ayşe Yılmaz",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1103",
+      "whenCreated": "2024-07-05T05:43:00Z",
+      "userAccountControl": 512,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [
+        "CN=Sales,OU=Groups,DC=corp,DC=example"
+      ],
+      "lastLogonTimestamp": "2026-12-20T05:43:00Z",
+      "pwdLastSet": "2026-11-12T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Mehmet Demir,OU=Staff,DC=corp,DC=example",
+      "sAMAccountName": "mehmet.demir",
+      "name": "Mehmet Demir",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1104",
+      "whenCreated": "2024-09-23T05:43:00Z",
+      "userAccountControl": 512,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [
+        "CN=Sales,OU=Groups,DC=corp,DC=example"
+      ],
+      "lastLogonTimestamp": "2026-12-21T05:43:00Z",
+      "pwdLastSet": "2026-10-08T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Elif Çelik,OU=Staff,DC=corp,DC=example",
+      "sAMAccountName": "elif.celik",
+      "name": "Elif Çelik",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1105",
+      "whenCreated": "2026-12-19T05:43:00Z",
+      "userAccountControl": 512,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [],
+      "lastLogonTimestamp": null,
+      "pwdLastSet": 0
+    },
+    {
+      "distinguishedName": "CN=Can Öztürk,OU=Staff,DC=corp,DC=example",
+      "sAMAccountName": "can.ozturk",
+      "name": "Can Öztürk",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1106",
+      "whenCreated": "2025-03-22T05:43:00Z",
+      "userAccountControl": 512,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [
+        "CN=SQL Admins,OU=Groups,DC=corp,DC=example"
+      ],
+      "lastLogonTimestamp": "2026-12-17T05:43:00Z",
+      "pwdLastSet": "2026-08-24T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Zeynep Kaya (admin),OU=Admins,DC=corp,DC=example",
+      "sAMAccountName": "adm.zkaya",
+      "name": "Zeynep Kaya (admin)",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1107",
+      "whenCreated": "2025-08-09T05:43:00Z",
+      "adminCount": 1,
+      "userAccountControl": 1049088,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [
+        "CN=Domain Admins,CN=Users,DC=corp,DC=example",
+        "CN=Protected Users,CN=Users,DC=corp,DC=example"
+      ],
+      "lastLogonTimestamp": "2026-12-21T05:43:00Z",
+      "pwdLastSet": "2026-11-22T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Ahmet Koç (admin),OU=Admins,DC=corp,DC=example",
+      "sAMAccountName": "adm.akoc",
+      "name": "Ahmet Koç (admin)",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1108",
+      "whenCreated": "2025-01-21T05:43:00Z",
+      "adminCount": 1,
+      "userAccountControl": 512,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [
+        "CN=IT-Tier0,OU=Groups,DC=corp,DC=example"
+      ],
+      "lastLogonTimestamp": "2026-12-19T05:43:00Z",
+      "pwdLastSet": "2026-06-05T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Emre Aydın (admin),OU=Admins,DC=corp,DC=example",
+      "sAMAccountName": "adm.eaydin",
+      "name": "Emre Aydın (admin)",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1109",
+      "whenCreated": "2023-12-18T05:43:00Z",
+      "adminCount": 1,
+      "userAccountControl": 1049088,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [
+        "CN=Enterprise Admins,CN=Users,DC=corp,DC=example"
+      ],
+      "lastLogonTimestamp": "2026-12-16T05:43:00Z",
+      "pwdLastSet": "2026-09-23T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Burak Şen,OU=Admins,DC=corp,DC=example",
+      "sAMAccountName": "ops.bsen",
+      "name": "Burak Şen",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1110",
+      "whenCreated": "2025-09-28T05:43:00Z",
+      "adminCount": 1,
+      "userAccountControl": 512,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [
+        "CN=Tier0-Ops,OU=Groups,DC=corp,DC=example"
+      ],
+      "lastLogonTimestamp": "2026-12-18T05:43:00Z",
+      "pwdLastSet": "2026-07-25T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=SQL Service,OU=Service Accounts,DC=corp,DC=example",
+      "sAMAccountName": "svc.sql",
+      "name": "SQL Service",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1111",
+      "whenCreated": "2022-11-13T05:43:00Z",
+      "userAccountControl": 66048,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [
+        "MSSQLSvc/sql01.corp.example:1433",
+        "MSSQLSvc/sql01.corp.example"
+      ],
+      "memberOf": [
+        "CN=SQL Admins,OU=Groups,DC=corp,DC=example"
+      ],
+      "lastLogonTimestamp": "2026-12-21T05:43:00Z",
+      "pwdLastSet": "2023-09-29T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Backup Service,OU=Service Accounts,DC=corp,DC=example",
+      "sAMAccountName": "svc.backup",
+      "name": "Backup Service",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1112",
+      "whenCreated": "2023-06-01T05:43:00Z",
+      "adminCount": 1,
+      "userAccountControl": 66048,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [
+        "backupagent/bkp01.corp.example"
+      ],
+      "memberOf": [
+        "CN=Backup Operators,CN=Builtin,DC=corp,DC=example"
+      ],
+      "lastLogonTimestamp": "2026-12-21T05:43:00Z",
+      "pwdLastSet": "2024-10-13T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Intranet Web,OU=Service Accounts,DC=corp,DC=example",
+      "sAMAccountName": "svc.web",
+      "name": "Intranet Web",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1113",
+      "whenCreated": "2024-03-27T05:43:00Z",
+      "userAccountControl": 16777728,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [
+        "HTTP/intranet.corp.example"
+      ],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-12-21T05:43:00Z",
+      "pwdLastSet": "2026-06-05T05:43:00Z",
+      "msDS-AllowedToDelegateTo": [
+        "cifs/dc01.corp.example",
+        "cifs/DC01"
+      ]
+    },
+    {
+      "distinguishedName": "CN=Monitoring,OU=Service Accounts,DC=corp,DC=example",
+      "sAMAccountName": "svc.monitor",
+      "name": "Monitoring",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1114",
+      "whenCreated": "2024-07-05T05:43:00Z",
+      "userAccountControl": 524800,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-12-21T05:43:00Z",
+      "pwdLastSet": "2026-02-25T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Legacy Scanner,OU=Service Accounts,DC=corp,DC=example",
+      "sAMAccountName": "legacy.scanner",
+      "name": "Legacy Scanner",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1115",
+      "whenCreated": "2022-08-05T05:43:00Z",
+      "userAccountControl": 4194816,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-12-10T05:43:00Z",
+      "pwdLastSet": "2026-04-06T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Reporting App,OU=Service Accounts,DC=corp,DC=example",
+      "sAMAccountName": "app.reporting",
+      "name": "Reporting App",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1116",
+      "whenCreated": "2025-01-21T05:43:00Z",
+      "userAccountControl": 640,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-12-20T05:43:00Z",
+      "pwdLastSet": "2026-09-13T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Stajyer Hesap,OU=Staff,DC=corp,DC=example",
+      "sAMAccountName": "temp.intern",
+      "name": "Stajyer Hesap",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1117",
+      "whenCreated": "2025-11-17T05:43:00Z",
+      "userAccountControl": 544,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [],
+      "lastLogonTimestamp": null,
+      "pwdLastSet": null
+    },
+    {
+      "distinguishedName": "CN=Hakan Şahin,OU=Contractors,DC=corp,DC=example",
+      "sAMAccountName": "hakan.sahin",
+      "name": "Hakan Şahin",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1118",
+      "whenCreated": "2023-09-09T05:43:00Z",
+      "userAccountControl": 512,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-06-15T05:43:00Z",
+      "pwdLastSet": "2025-06-10T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Selin Arslan,OU=Staff,DC=corp,DC=example",
+      "sAMAccountName": "selin.arslan",
+      "name": "Selin Arslan",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1119",
+      "whenCreated": "2023-02-21T05:43:00Z",
+      "adminCount": 1,
+      "userAccountControl": 512,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-12-20T05:43:00Z",
+      "pwdLastSet": "2026-10-23T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Old Admin,OU=Admins,DC=corp,DC=example",
+      "sAMAccountName": "adm.old",
+      "name": "Old Admin",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1120",
+      "whenCreated": "2021-07-01T05:43:00Z",
+      "adminCount": 1,
+      "userAccountControl": 514,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [
+        "CN=Domain Admins,CN=Users,DC=corp,DC=example"
+      ],
+      "lastLogonTimestamp": "2025-11-17T05:43:00Z",
+      "pwdLastSet": "2025-01-21T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Helpdesk 1,OU=IT,DC=corp,DC=example",
+      "sAMAccountName": "help.desk1",
+      "name": "Helpdesk 1",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1121",
+      "whenCreated": "2026-02-25T05:43:00Z",
+      "adminCount": 1,
+      "userAccountControl": 512,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [
+        "CN=Account Operators,CN=Builtin,DC=corp,DC=example"
+      ],
+      "lastLogonTimestamp": "2026-12-21T05:43:00Z",
+      "pwdLastSet": "2026-11-07T05:43:00Z"
+    },
+    {
+      "distinguishedName": "CN=Deniz Yurt,OU=Staff,DC=corp,DC=example",
+      "sAMAccountName": "deniz.yurt",
+      "name": "Deniz Yurt",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1122",
+      "whenCreated": "2026-06-05T05:43:00Z",
+      "userAccountControl": 512,
+      "primaryGroupID": 513,
+      "servicePrincipalName": [],
+      "memberOf": [
+        "CN=Sales,OU=Groups,DC=corp,DC=example"
+      ],
+      "lastLogonTimestamp": "2026-12-19T05:43:00Z",
+      "pwdLastSet": "2026-12-02T05:43:00Z"
+    }
+  ],
+  "groups": [
+    {
+      "distinguishedName": "CN=Domain Admins,CN=Users,DC=corp,DC=example",
+      "sAMAccountName": "Domain Admins",
+      "name": "Domain Admins",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-512",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "adminCount": 1,
+      "member": [
+        "CN=Administrator,CN=Users,DC=corp,DC=example",
+        "CN=Zeynep Kaya (admin),OU=Admins,DC=corp,DC=example",
+        "CN=IT-Tier0,OU=Groups,DC=corp,DC=example",
+        "CN=Old Admin,OU=Admins,DC=corp,DC=example"
+      ]
+    },
+    {
+      "distinguishedName": "CN=Enterprise Admins,CN=Users,DC=corp,DC=example",
+      "sAMAccountName": "Enterprise Admins",
+      "name": "Enterprise Admins",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-519",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "adminCount": 1,
+      "member": [
+        "CN=Emre Aydın (admin),OU=Admins,DC=corp,DC=example"
+      ]
+    },
+    {
+      "distinguishedName": "CN=Schema Admins,CN=Users,DC=corp,DC=example",
+      "sAMAccountName": "Schema Admins",
+      "name": "Schema Admins",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-518",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "adminCount": 1,
+      "member": [
+        "CN=Administrator,CN=Users,DC=corp,DC=example"
+      ]
+    },
+    {
+      "distinguishedName": "CN=Domain Users,CN=Users,DC=corp,DC=example",
+      "sAMAccountName": "Domain Users",
+      "name": "Domain Users",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-513",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "member": []
+    },
+    {
+      "distinguishedName": "CN=Domain Computers,CN=Users,DC=corp,DC=example",
+      "sAMAccountName": "Domain Computers",
+      "name": "Domain Computers",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-515",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "member": []
+    },
+    {
+      "distinguishedName": "CN=Domain Controllers,CN=Users,DC=corp,DC=example",
+      "sAMAccountName": "Domain Controllers",
+      "name": "Domain Controllers",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-516",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "adminCount": 1,
+      "member": []
+    },
+    {
+      "distinguishedName": "CN=Protected Users,CN=Users,DC=corp,DC=example",
+      "sAMAccountName": "Protected Users",
+      "name": "Protected Users",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-525",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "member": [
+        "CN=Zeynep Kaya (admin),OU=Admins,DC=corp,DC=example"
+      ]
+    },
+    {
+      "distinguishedName": "CN=Administrators,CN=Builtin,DC=corp,DC=example",
+      "sAMAccountName": "Administrators",
+      "name": "Administrators",
+      "objectSid": "S-1-5-32-544",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "adminCount": 1,
+      "member": [
+        "CN=Administrator,CN=Users,DC=corp,DC=example",
+        "CN=Domain Admins,CN=Users,DC=corp,DC=example",
+        "CN=Enterprise Admins,CN=Users,DC=corp,DC=example"
+      ]
+    },
+    {
+      "distinguishedName": "CN=Account Operators,CN=Builtin,DC=corp,DC=example",
+      "sAMAccountName": "Account Operators",
+      "name": "Account Operators",
+      "objectSid": "S-1-5-32-548",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "adminCount": 1,
+      "member": [
+        "CN=Helpdesk 1,OU=IT,DC=corp,DC=example"
+      ]
+    },
+    {
+      "distinguishedName": "CN=Backup Operators,CN=Builtin,DC=corp,DC=example",
+      "sAMAccountName": "Backup Operators",
+      "name": "Backup Operators",
+      "objectSid": "S-1-5-32-551",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "adminCount": 1,
+      "member": [
+        "CN=Backup Service,OU=Service Accounts,DC=corp,DC=example"
+      ]
+    },
+    {
+      "distinguishedName": "CN=Print Operators,CN=Builtin,DC=corp,DC=example",
+      "sAMAccountName": "Print Operators",
+      "name": "Print Operators",
+      "objectSid": "S-1-5-32-550",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "adminCount": 1,
+      "member": []
+    },
+    {
+      "distinguishedName": "CN=IT-Tier0,OU=Groups,DC=corp,DC=example",
+      "sAMAccountName": "IT-Tier0",
+      "name": "IT-Tier0",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1300",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "adminCount": 1,
+      "member": [
+        "CN=Ahmet Koç (admin),OU=Admins,DC=corp,DC=example",
+        "CN=Tier0-Ops,OU=Groups,DC=corp,DC=example"
+      ]
+    },
+    {
+      "distinguishedName": "CN=Tier0-Ops,OU=Groups,DC=corp,DC=example",
+      "sAMAccountName": "Tier0-Ops",
+      "name": "Tier0-Ops",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1301",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "adminCount": 1,
+      "member": [
+        "CN=IT-Tier0,OU=Groups,DC=corp,DC=example",
+        "CN=Burak Şen,OU=Admins,DC=corp,DC=example"
+      ]
+    },
+    {
+      "distinguishedName": "CN=Sales,OU=Groups,DC=corp,DC=example",
+      "sAMAccountName": "Sales",
+      "name": "Sales",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1302",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "member": [
+        "CN=Ayşe Yılmaz,OU=Staff,DC=corp,DC=example",
+        "CN=Mehmet Demir,OU=Staff,DC=corp,DC=example",
+        "CN=Deniz Yurt,OU=Staff,DC=corp,DC=example"
+      ]
+    },
+    {
+      "distinguishedName": "CN=SQL Admins,OU=Groups,DC=corp,DC=example",
+      "sAMAccountName": "SQL Admins",
+      "name": "SQL Admins",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1303",
+      "whenCreated": "2020-05-27T05:43:00Z",
+      "member": [
+        "CN=SQL Service,OU=Service Accounts,DC=corp,DC=example",
+        "CN=Can Öztürk,OU=Staff,DC=corp,DC=example"
+      ]
+    }
+  ],
+  "computers": [
+    {
+      "distinguishedName": "CN=DC01,OU=Domain Controllers,DC=corp,DC=example",
+      "sAMAccountName": "DC01$",
+      "name": "DC01",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1000",
+      "whenCreated": "2022-11-13T05:43:00Z",
+      "userAccountControl": 532480,
+      "primaryGroupID": 516,
+      "servicePrincipalName": [
+        "HOST/dc01.corp.example",
+        "HOST/DC01"
+      ],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-12-21T05:43:00Z",
+      "pwdLastSet": "2026-12-21T05:43:00Z",
+      "operatingSystem": "Windows Server 2022 Datacenter",
+      "operatingSystemVersion": "10.0 (20348)",
+      "dNSHostName": "dc01.corp.example"
+    },
+    {
+      "distinguishedName": "CN=DC02,OU=Domain Controllers,DC=corp,DC=example",
+      "sAMAccountName": "DC02$",
+      "name": "DC02",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1001",
+      "whenCreated": "2022-11-13T05:43:00Z",
+      "userAccountControl": 532480,
+      "primaryGroupID": 516,
+      "servicePrincipalName": [
+        "HOST/dc02.corp.example",
+        "HOST/DC02"
+      ],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-12-21T05:43:00Z",
+      "pwdLastSet": "2026-12-21T05:43:00Z",
+      "operatingSystem": "Windows Server 2025 Datacenter",
+      "operatingSystemVersion": "10.0 (26100)",
+      "dNSHostName": "dc02.corp.example"
+    },
+    {
+      "distinguishedName": "CN=SQL01,OU=Servers,DC=corp,DC=example",
+      "sAMAccountName": "SQL01$",
+      "name": "SQL01",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1200",
+      "whenCreated": "2022-11-13T05:43:00Z",
+      "userAccountControl": 4096,
+      "primaryGroupID": 515,
+      "servicePrincipalName": [
+        "HOST/sql01.corp.example",
+        "HOST/SQL01"
+      ],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-12-21T05:43:00Z",
+      "pwdLastSet": "2026-12-21T05:43:00Z",
+      "operatingSystem": "Windows Server 2019 Standard",
+      "operatingSystemVersion": "10.0 (17763)",
+      "dNSHostName": "sql01.corp.example"
+    },
+    {
+      "distinguishedName": "CN=APP02,OU=Servers,DC=corp,DC=example",
+      "sAMAccountName": "APP02$",
+      "name": "APP02",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1201",
+      "whenCreated": "2022-11-13T05:43:00Z",
+      "userAccountControl": 528384,
+      "primaryGroupID": 515,
+      "servicePrincipalName": [
+        "HOST/app02.corp.example",
+        "HOST/APP02"
+      ],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-12-20T05:43:00Z",
+      "pwdLastSet": "2026-12-20T05:43:00Z",
+      "operatingSystem": "Windows Server 2016 Standard",
+      "operatingSystemVersion": "10.0 (14393)",
+      "dNSHostName": "app02.corp.example"
+    },
+    {
+      "distinguishedName": "CN=FILE-OLD,OU=Servers,DC=corp,DC=example",
+      "sAMAccountName": "FILE-OLD$",
+      "name": "FILE-OLD",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1202",
+      "whenCreated": "2022-11-13T05:43:00Z",
+      "userAccountControl": 4096,
+      "primaryGroupID": 515,
+      "servicePrincipalName": [
+        "HOST/file-old.corp.example",
+        "HOST/FILE-OLD"
+      ],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-12-18T05:43:00Z",
+      "pwdLastSet": "2026-12-18T05:43:00Z",
+      "operatingSystem": "Windows Server 2008 R2 Standard",
+      "operatingSystemVersion": "6.1 (7601)",
+      "dNSHostName": "file-old.corp.example"
+    },
+    {
+      "distinguishedName": "CN=WEB01,OU=Servers,DC=corp,DC=example",
+      "sAMAccountName": "WEB01$",
+      "name": "WEB01",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1203",
+      "whenCreated": "2022-11-13T05:43:00Z",
+      "userAccountControl": 4096,
+      "primaryGroupID": 515,
+      "servicePrincipalName": [
+        "HOST/web01.corp.example",
+        "HOST/WEB01"
+      ],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-12-21T05:43:00Z",
+      "pwdLastSet": "2026-12-21T05:43:00Z",
+      "operatingSystem": "Windows Server 2012 R2 Standard",
+      "operatingSystemVersion": "6.3 (9600)",
+      "dNSHostName": "web01.corp.example"
+    },
+    {
+      "distinguishedName": "CN=WS-0142,OU=Workstations,DC=corp,DC=example",
+      "sAMAccountName": "WS-0142$",
+      "name": "WS-0142",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1204",
+      "whenCreated": "2022-11-13T05:43:00Z",
+      "userAccountControl": 4096,
+      "primaryGroupID": 515,
+      "servicePrincipalName": [
+        "HOST/ws-0142.corp.example",
+        "HOST/WS-0142"
+      ],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-12-21T05:43:00Z",
+      "pwdLastSet": "2026-12-21T05:43:00Z",
+      "operatingSystem": "Windows 11 Pro",
+      "operatingSystemVersion": "10.0 (26100)",
+      "dNSHostName": "ws-0142.corp.example"
+    },
+    {
+      "distinguishedName": "CN=WS-0099,OU=Workstations,DC=corp,DC=example",
+      "sAMAccountName": "WS-0099$",
+      "name": "WS-0099",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1205",
+      "whenCreated": "2022-11-13T05:43:00Z",
+      "userAccountControl": 4096,
+      "primaryGroupID": 515,
+      "servicePrincipalName": [
+        "HOST/ws-0099.corp.example",
+        "HOST/WS-0099"
+      ],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-05-06T05:43:00Z",
+      "pwdLastSet": "2026-11-27T05:43:00Z",
+      "operatingSystem": "Windows 7 Professional",
+      "operatingSystemVersion": "6.1 (7601)",
+      "dNSHostName": "ws-0099.corp.example"
+    },
+    {
+      "distinguishedName": "CN=KIOSK-01,OU=Workstations,DC=corp,DC=example",
+      "sAMAccountName": "KIOSK-01$",
+      "name": "KIOSK-01",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1206",
+      "whenCreated": "2022-11-13T05:43:00Z",
+      "userAccountControl": 4096,
+      "primaryGroupID": 515,
+      "servicePrincipalName": [
+        "HOST/kiosk-01.corp.example",
+        "HOST/KIOSK-01"
+      ],
+      "memberOf": [],
+      "lastLogonTimestamp": "2026-12-20T05:43:00Z",
+      "pwdLastSet": "2026-12-20T05:43:00Z",
+      "operatingSystem": "Windows 10 Enterprise LTSC",
+      "operatingSystemVersion": "10.0 (17763)",
+      "dNSHostName": "kiosk-01.corp.example"
+    },
+    {
+      "distinguishedName": "CN=PRN-OLD,OU=Workstations,DC=corp,DC=example",
+      "sAMAccountName": "PRN-OLD$",
+      "name": "PRN-OLD",
+      "objectSid": "S-1-5-21-3623811015-3361044348-30300820-1207",
+      "whenCreated": "2022-11-13T05:43:00Z",
+      "userAccountControl": 4098,
+      "primaryGroupID": 515,
+      "servicePrincipalName": [
+        "HOST/prn-old.corp.example",
+        "HOST/PRN-OLD"
+      ],
+      "memberOf": [],
+      "lastLogonTimestamp": "2022-11-13T05:43:00Z",
+      "pwdLastSet": "2026-11-27T05:43:00Z",
+      "operatingSystem": "Windows XP Professional",
+      "operatingSystemVersion": "5.1 (2600)",
+      "dNSHostName": "prn-old.corp.example"
+    }
+  ]
+}

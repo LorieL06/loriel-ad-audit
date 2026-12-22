@@ -1,0 +1,814 @@
+version: 1
+
+dn: OU=Staff,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: organizationalUnit
+ou: Staff
+
+dn: CN=Administrator,CN=Users,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Administrator
+distinguishedName: CN=Administrator,CN=Users,DC=corp,DC=example
+sAMAccountName: Administrator
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4B9AEAAA==
+whenCreated: 20200527054300.0Z
+adminCount: 1
+userAccountControl: 66048
+primaryGroupID: 513
+lastLogonTimestamp: 134423053800000000
+pwdLastSet: 133896877800000000
+memberOf: CN=Domain Admins,CN=Users,DC=corp,DC=example
+memberOf: CN=Schema Admins,CN=Users,DC=corp,DC=example
+memberOf: CN=Administrators,CN=Builtin,DC=corp,DC=example
+
+dn: CN=Guest,CN=Users,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Guest
+distinguishedName: CN=Guest,CN=Users,DC=corp,DC=example
+sAMAccountName: Guest
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4B9QEAAA==
+whenCreated: 20200527054300.0Z
+userAccountControl: 66082
+primaryGroupID: 513
+
+dn: CN=krbtgt,CN=Users,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: krbtgt
+distinguishedName: CN=krbtgt,CN=Users,DC=corp,DC=example
+sAMAccountName: krbtgt
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4B9gEAAA==
+whenCreated: 20200527054300.0Z
+adminCount: 1
+userAccountControl: 514
+primaryGroupID: 513
+pwdLastSet: 133228141800000000
+
+dn:: Q049QXnFn2UgWcSxbG1heixPVT1TdGFmZixEQz1jb3JwLERDPWV4YW1wbGU=
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn:: QXnFn2UgWcSxbG1heg==
+distinguishedName:: Q049QXnFn2UgWcSxbG1heixPVT1TdGFmZixEQz1jb3JwLERDPWV4YW1w
+ bGU=
+sAMAccountName: ayse.yilmaz
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BTwQAAA==
+whenCreated: 20240705054300.0Z
+userAccountControl: 512
+primaryGroupID: 513
+lastLogonTimestamp: 134422189800000000
+pwdLastSet: 134389357800000000
+memberOf: CN=Sales,OU=Groups,DC=corp,DC=example
+
+dn: CN=Mehmet Demir,OU=Staff,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Mehmet Demir
+distinguishedName: CN=Mehmet Demir,OU=Staff,DC=corp,DC=example
+sAMAccountName: mehmet.demir
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BUAQAAA==
+whenCreated: 20240923054300.0Z
+userAccountControl: 512
+primaryGroupID: 513
+lastLogonTimestamp: 134423053800000000
+pwdLastSet: 134359117800000000
+memberOf: CN=Sales,OU=Groups,DC=corp,DC=example
+
+dn:: Q049RWxpZiDDh2VsaWssT1U9U3RhZmYsREM9Y29ycCxEQz1leGFtcGxl
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn:: RWxpZiDDh2VsaWs=
+distinguishedName:: Q049RWxpZiDDh2VsaWssT1U9U3RhZmYsREM9Y29ycCxEQz1leGFtcGxl
+sAMAccountName: elif.celik
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BUQQAAA==
+whenCreated: 20261219054300.0Z
+userAccountControl: 512
+primaryGroupID: 513
+pwdLastSet: 0
+
+dn:: Q049Q2FuIMOWenTDvHJrLE9VPVN0YWZmLERDPWNvcnAsREM9ZXhhbXBsZQ==
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn:: Q2FuIMOWenTDvHJr
+distinguishedName:: Q049Q2FuIMOWenTDvHJrLE9VPVN0YWZmLERDPWNvcnAsREM9ZXhhbXBs
+ ZQ==
+sAMAccountName: can.ozturk
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BUgQAAA==
+whenCreated: 20250322054300.0Z
+userAccountControl: 512
+primaryGroupID: 513
+lastLogonTimestamp: 134419597800000000
+pwdLastSet: 134320237800000000
+memberOf: CN=SQL Admins,OU=Groups,DC=corp,DC=example
+
+dn: CN=Zeynep Kaya (admin),OU=Admins,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Zeynep Kaya (admin)
+distinguishedName: CN=Zeynep Kaya (admin),OU=Admins,DC=corp,DC=example
+sAMAccountName: adm.zkaya
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BUwQAAA==
+whenCreated: 20250809054300.0Z
+adminCount: 1
+userAccountControl: 1049088
+primaryGroupID: 513
+lastLogonTimestamp: 134423053800000000
+pwdLastSet: 134397997800000000
+memberOf: CN=Domain Admins,CN=Users,DC=corp,DC=example
+memberOf: CN=Protected Users,CN=Users,DC=corp,DC=example
+
+dn:: Q049QWhtZXQgS2/DpyAoYWRtaW4pLE9VPUFkbWlucyxEQz1jb3JwLERDPWV4YW1wbGU=
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn:: QWhtZXQgS2/DpyAoYWRtaW4p
+distinguishedName:: Q049QWhtZXQgS2/DpyAoYWRtaW4pLE9VPUFkbWlucyxEQz1jb3JwLERD
+ PWV4YW1wbGU=
+sAMAccountName: adm.akoc
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BVAQAAA==
+whenCreated: 20250121054300.0Z
+adminCount: 1
+userAccountControl: 512
+primaryGroupID: 513
+lastLogonTimestamp: 134421325800000000
+pwdLastSet: 134251117800000000
+memberOf: CN=IT-Tier0,OU=Groups,DC=corp,DC=example
+
+dn:: Q049RW1yZSBBeWTEsW4gKGFkbWluKSxPVT1BZG1pbnMsREM9Y29ycCxEQz1leGFtcGxl
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn:: RW1yZSBBeWTEsW4gKGFkbWluKQ==
+distinguishedName:: Q049RW1yZSBBeWTEsW4gKGFkbWluKSxPVT1BZG1pbnMsREM9Y29ycCxE
+ Qz1leGFtcGxl
+sAMAccountName: adm.eaydin
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BVQQAAA==
+whenCreated: 20231218054300.0Z
+adminCount: 1
+userAccountControl: 1049088
+primaryGroupID: 513
+lastLogonTimestamp: 134418733800000000
+pwdLastSet: 134346157800000000
+memberOf: CN=Enterprise Admins,CN=Users,DC=corp,DC=example
+
+dn:: Q049QnVyYWsgxZ5lbixPVT1BZG1pbnMsREM9Y29ycCxEQz1leGFtcGxl
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn:: QnVyYWsgxZ5lbg==
+distinguishedName:: Q049QnVyYWsgxZ5lbixPVT1BZG1pbnMsREM9Y29ycCxEQz1leGFtcGxl
+sAMAccountName: ops.bsen
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BVgQAAA==
+whenCreated: 20250928054300.0Z
+adminCount: 1
+userAccountControl: 512
+primaryGroupID: 513
+lastLogonTimestamp: 134420461800000000
+pwdLastSet: 134294317800000000
+memberOf: CN=Tier0-Ops,OU=Groups,DC=corp,DC=example
+
+dn: CN=SQL Service,OU=Service Accounts,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: SQL Service
+distinguishedName: CN=SQL Service,OU=Service Accounts,DC=corp,DC=example
+sAMAccountName: svc.sql
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BVwQAAA==
+whenCreated: 20221113054300.0Z
+userAccountControl: 66048
+primaryGroupID: 513
+servicePrincipalName: MSSQLSvc/sql01.corp.example:1433
+servicePrincipalName: MSSQLSvc/sql01.corp.example
+lastLogonTimestamp: 134423053800000000
+pwdLastSet: 133404397800000000
+memberOf: CN=SQL Admins,OU=Groups,DC=corp,DC=example
+
+dn: CN=Backup Service,OU=Service Accounts,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Backup Service
+distinguishedName: CN=Backup Service,OU=Service Accounts,DC=corp,DC=example
+sAMAccountName: svc.backup
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BWAQAAA==
+whenCreated: 20230601054300.0Z
+adminCount: 1
+userAccountControl: 66048
+primaryGroupID: 513
+servicePrincipalName: backupagent/bkp01.corp.example
+lastLogonTimestamp: 134423053800000000
+pwdLastSet: 133732717800000000
+memberOf: CN=Backup Operators,CN=Builtin,DC=corp,DC=example
+
+dn: CN=Intranet Web,OU=Service Accounts,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Intranet Web
+distinguishedName: CN=Intranet Web,OU=Service Accounts,DC=corp,DC=example
+sAMAccountName: svc.web
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BWQQAAA==
+whenCreated: 20240327054300.0Z
+userAccountControl: 16777728
+primaryGroupID: 513
+servicePrincipalName: HTTP/intranet.corp.example
+msDS-AllowedToDelegateTo: cifs/dc01.corp.example
+msDS-AllowedToDelegateTo: cifs/DC01
+lastLogonTimestamp: 134423053800000000
+pwdLastSet: 134251117800000000
+
+dn: CN=Monitoring,OU=Service Accounts,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Monitoring
+distinguishedName: CN=Monitoring,OU=Service Accounts,DC=corp,DC=example
+sAMAccountName: svc.monitor
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BWgQAAA==
+whenCreated: 20240705054300.0Z
+userAccountControl: 524800
+primaryGroupID: 513
+lastLogonTimestamp: 134423053800000000
+pwdLastSet: 134164717800000000
+
+dn: CN=Legacy Scanner,OU=Service Accounts,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Legacy Scanner
+distinguishedName: CN=Legacy Scanner,OU=Service Accounts,DC=corp,DC=example
+sAMAccountName: legacy.scanner
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BWwQAAA==
+whenCreated: 20220805054300.0Z
+userAccountControl: 4194816
+primaryGroupID: 513
+lastLogonTimestamp: 134413549800000000
+pwdLastSet: 134199277800000000
+
+dn: CN=Reporting App,OU=Service Accounts,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Reporting App
+distinguishedName: CN=Reporting App,OU=Service Accounts,DC=corp,DC=example
+sAMAccountName: app.reporting
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BXAQAAA==
+whenCreated: 20250121054300.0Z
+userAccountControl: 640
+primaryGroupID: 513
+lastLogonTimestamp: 134422189800000000
+pwdLastSet: 134337517800000000
+
+dn: CN=Stajyer Hesap,OU=Staff,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Stajyer Hesap
+distinguishedName: CN=Stajyer Hesap,OU=Staff,DC=corp,DC=example
+sAMAccountName: temp.intern
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BXQQAAA==
+whenCreated: 20251117054300.0Z
+userAccountControl: 544
+primaryGroupID: 513
+
+dn:: Q049SGFrYW4gxZ5haGluLE9VPUNvbnRyYWN0b3JzLERDPWNvcnAsREM9ZXhhbXBsZQ==
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn:: SGFrYW4gxZ5haGlu
+distinguishedName:: Q049SGFrYW4gxZ5haGluLE9VPUNvbnRyYWN0b3JzLERDPWNvcnAsREM9
+ ZXhhbXBsZQ==
+sAMAccountName: hakan.sahin
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BXgQAAA==
+whenCreated: 20230909054300.0Z
+userAccountControl: 512
+primaryGroupID: 513
+lastLogonTimestamp: 134259757800000000
+pwdLastSet: 133940077800000000
+
+dn: CN=Selin Arslan,OU=Staff,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Selin Arslan
+distinguishedName: CN=Selin Arslan,OU=Staff,DC=corp,DC=example
+sAMAccountName: selin.arslan
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BXwQAAA==
+whenCreated: 20230221054300.0Z
+adminCount: 1
+userAccountControl: 512
+primaryGroupID: 513
+lastLogonTimestamp: 134422189800000000
+pwdLastSet: 134372077800000000
+
+dn: CN=Old Admin,OU=Admins,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Old Admin
+distinguishedName: CN=Old Admin,OU=Admins,DC=corp,DC=example
+sAMAccountName: adm.old
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BYAQAAA==
+whenCreated: 20210701054300.0Z
+adminCount: 1
+userAccountControl: 514
+primaryGroupID: 513
+lastLogonTimestamp: 134078317800000000
+pwdLastSet: 133819117800000000
+memberOf: CN=Domain Admins,CN=Users,DC=corp,DC=example
+
+dn: CN=Helpdesk 1,OU=IT,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Helpdesk 1
+distinguishedName: CN=Helpdesk 1,OU=IT,DC=corp,DC=example
+sAMAccountName: help.desk1
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BYQQAAA==
+whenCreated: 20260225054300.0Z
+adminCount: 1
+userAccountControl: 512
+primaryGroupID: 513
+lastLogonTimestamp: 134423053800000000
+pwdLastSet: 134385037800000000
+memberOf: CN=Account Operators,CN=Builtin,DC=corp,DC=example
+
+dn: CN=Deniz Yurt,OU=Staff,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Deniz Yurt
+distinguishedName: CN=Deniz Yurt,OU=Staff,DC=corp,DC=example
+sAMAccountName: deniz.yurt
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BYgQAAA==
+whenCreated: 20260605054300.0Z
+userAccountControl: 512
+primaryGroupID: 513
+lastLogonTimestamp: 134421325800000000
+pwdLastSet: 134406637800000000
+memberOf: CN=Sales,OU=Groups,DC=corp,DC=example
+
+dn: CN=DC01,OU=Domain Controllers,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+objectClass: computer
+cn: DC01
+distinguishedName: CN=DC01,OU=Domain Controllers,DC=corp,DC=example
+sAMAccountName: DC01$
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4B6AMAAA==
+whenCreated: 20221113054300.0Z
+userAccountControl: 532480
+primaryGroupID: 516
+servicePrincipalName: HOST/dc01.corp.example
+servicePrincipalName: HOST/DC01
+lastLogonTimestamp: 134423053800000000
+pwdLastSet: 134423053800000000
+operatingSystem: Windows Server 2022 Datacenter
+operatingSystemVersion: 10.0 (20348)
+dNSHostName: dc01.corp.example
+
+dn: CN=DC02,OU=Domain Controllers,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+objectClass: computer
+cn: DC02
+distinguishedName: CN=DC02,OU=Domain Controllers,DC=corp,DC=example
+sAMAccountName: DC02$
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4B6QMAAA==
+whenCreated: 20221113054300.0Z
+userAccountControl: 532480
+primaryGroupID: 516
+servicePrincipalName: HOST/dc02.corp.example
+servicePrincipalName: HOST/DC02
+lastLogonTimestamp: 134423053800000000
+pwdLastSet: 134423053800000000
+operatingSystem: Windows Server 2025 Datacenter
+operatingSystemVersion: 10.0 (26100)
+dNSHostName: dc02.corp.example
+
+dn: CN=SQL01,OU=Servers,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+objectClass: computer
+cn: SQL01
+distinguishedName: CN=SQL01,OU=Servers,DC=corp,DC=example
+sAMAccountName: SQL01$
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BsAQAAA==
+whenCreated: 20221113054300.0Z
+userAccountControl: 4096
+primaryGroupID: 515
+servicePrincipalName: HOST/sql01.corp.example
+servicePrincipalName: HOST/SQL01
+lastLogonTimestamp: 134423053800000000
+pwdLastSet: 134423053800000000
+operatingSystem: Windows Server 2019 Standard
+operatingSystemVersion: 10.0 (17763)
+dNSHostName: sql01.corp.example
+
+dn: CN=APP02,OU=Servers,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+objectClass: computer
+cn: APP02
+distinguishedName: CN=APP02,OU=Servers,DC=corp,DC=example
+sAMAccountName: APP02$
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BsQQAAA==
+whenCreated: 20221113054300.0Z
+userAccountControl: 528384
+primaryGroupID: 515
+servicePrincipalName: HOST/app02.corp.example
+servicePrincipalName: HOST/APP02
+lastLogonTimestamp: 134422189800000000
+pwdLastSet: 134422189800000000
+operatingSystem: Windows Server 2016 Standard
+operatingSystemVersion: 10.0 (14393)
+dNSHostName: app02.corp.example
+
+dn: CN=FILE-OLD,OU=Servers,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+objectClass: computer
+cn: FILE-OLD
+distinguishedName: CN=FILE-OLD,OU=Servers,DC=corp,DC=example
+sAMAccountName: FILE-OLD$
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BsgQAAA==
+whenCreated: 20221113054300.0Z
+userAccountControl: 4096
+primaryGroupID: 515
+servicePrincipalName: HOST/file-old.corp.example
+servicePrincipalName: HOST/FILE-OLD
+lastLogonTimestamp: 134420461800000000
+pwdLastSet: 134420461800000000
+operatingSystem: Windows Server 2008 R2 Standard
+operatingSystemVersion: 6.1 (7601)
+dNSHostName: file-old.corp.example
+
+dn: CN=WEB01,OU=Servers,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+objectClass: computer
+cn: WEB01
+distinguishedName: CN=WEB01,OU=Servers,DC=corp,DC=example
+sAMAccountName: WEB01$
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BswQAAA==
+whenCreated: 20221113054300.0Z
+userAccountControl: 4096
+primaryGroupID: 515
+servicePrincipalName: HOST/web01.corp.example
+servicePrincipalName: HOST/WEB01
+lastLogonTimestamp: 134423053800000000
+pwdLastSet: 134423053800000000
+operatingSystem: Windows Server 2012 R2 Standard
+operatingSystemVersion: 6.3 (9600)
+dNSHostName: web01.corp.example
+
+dn: CN=WS-0142,OU=Workstations,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+objectClass: computer
+cn: WS-0142
+distinguishedName: CN=WS-0142,OU=Workstations,DC=corp,DC=example
+sAMAccountName: WS-0142$
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BtAQAAA==
+whenCreated: 20221113054300.0Z
+userAccountControl: 4096
+primaryGroupID: 515
+servicePrincipalName: HOST/ws-0142.corp.example
+servicePrincipalName: HOST/WS-0142
+lastLogonTimestamp: 134423053800000000
+pwdLastSet: 134423053800000000
+operatingSystem: Windows 11 Pro
+operatingSystemVersion: 10.0 (26100)
+dNSHostName: ws-0142.corp.example
+
+dn: CN=WS-0099,OU=Workstations,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+objectClass: computer
+cn: WS-0099
+distinguishedName: CN=WS-0099,OU=Workstations,DC=corp,DC=example
+sAMAccountName: WS-0099$
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BtQQAAA==
+whenCreated: 20221113054300.0Z
+userAccountControl: 4096
+primaryGroupID: 515
+servicePrincipalName: HOST/ws-0099.corp.example
+servicePrincipalName: HOST/WS-0099
+lastLogonTimestamp: 134225197800000000
+pwdLastSet: 134402317800000000
+operatingSystem: Windows 7 Professional
+operatingSystemVersion: 6.1 (7601)
+dNSHostName: ws-0099.corp.example
+
+dn: CN=KIOSK-01,OU=Workstations,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+objectClass: computer
+cn: KIOSK-01
+distinguishedName: CN=KIOSK-01,OU=Workstations,DC=corp,DC=example
+sAMAccountName: KIOSK-01$
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BtgQAAA==
+whenCreated: 20221113054300.0Z
+userAccountControl: 4096
+primaryGroupID: 515
+servicePrincipalName: HOST/kiosk-01.corp.example
+servicePrincipalName: HOST/KIOSK-01
+lastLogonTimestamp: 134422189800000000
+pwdLastSet: 134422189800000000
+operatingSystem: Windows 10 Enterprise LTSC
+operatingSystemVersion: 10.0 (17763)
+dNSHostName: kiosk-01.corp.example
+
+dn: CN=PRN-OLD,OU=Workstations,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+objectClass: computer
+cn: PRN-OLD
+distinguishedName: CN=PRN-OLD,OU=Workstations,DC=corp,DC=example
+sAMAccountName: PRN-OLD$
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BtwQAAA==
+whenCreated: 20221113054300.0Z
+userAccountControl: 4098
+primaryGroupID: 515
+servicePrincipalName: HOST/prn-old.corp.example
+servicePrincipalName: HOST/PRN-OLD
+lastLogonTimestamp: 133127917800000000
+pwdLastSet: 134402317800000000
+operatingSystem: Windows XP Professional
+operatingSystemVersion: 5.1 (2600)
+dNSHostName: prn-old.corp.example
+
+dn: CN=Domain Admins,CN=Users,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: Domain Admins
+distinguishedName: CN=Domain Admins,CN=Users,DC=corp,DC=example
+sAMAccountName: Domain Admins
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BAAIAAA==
+whenCreated: 20200527054300.0Z
+adminCount: 1
+member: CN=Administrator,CN=Users,DC=corp,DC=example
+member: CN=Zeynep Kaya (admin),OU=Admins,DC=corp,DC=example
+member: CN=IT-Tier0,OU=Groups,DC=corp,DC=example
+member: CN=Old Admin,OU=Admins,DC=corp,DC=example
+memberOf: CN=Administrators,CN=Builtin,DC=corp,DC=example
+
+dn: CN=Enterprise Admins,CN=Users,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: Enterprise Admins
+distinguishedName: CN=Enterprise Admins,CN=Users,DC=corp,DC=example
+sAMAccountName: Enterprise Admins
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BBwIAAA==
+whenCreated: 20200527054300.0Z
+adminCount: 1
+member:: Q049RW1yZSBBeWTEsW4gKGFkbWluKSxPVT1BZG1pbnMsREM9Y29ycCxEQz1leGFtcGx
+ l
+memberOf: CN=Administrators,CN=Builtin,DC=corp,DC=example
+
+dn: CN=Schema Admins,CN=Users,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: Schema Admins
+distinguishedName: CN=Schema Admins,CN=Users,DC=corp,DC=example
+sAMAccountName: Schema Admins
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BBgIAAA==
+whenCreated: 20200527054300.0Z
+adminCount: 1
+member: CN=Administrator,CN=Users,DC=corp,DC=example
+
+dn: CN=Domain Users,CN=Users,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: Domain Users
+distinguishedName: CN=Domain Users,CN=Users,DC=corp,DC=example
+sAMAccountName: Domain Users
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BAQIAAA==
+whenCreated: 20200527054300.0Z
+
+dn: CN=Domain Computers,CN=Users,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: Domain Computers
+distinguishedName: CN=Domain Computers,CN=Users,DC=corp,DC=example
+sAMAccountName: Domain Computers
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BAwIAAA==
+whenCreated: 20200527054300.0Z
+
+dn: CN=Domain Controllers,CN=Users,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: Domain Controllers
+distinguishedName: CN=Domain Controllers,CN=Users,DC=corp,DC=example
+sAMAccountName: Domain Controllers
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BBAIAAA==
+whenCreated: 20200527054300.0Z
+adminCount: 1
+
+dn: CN=Protected Users,CN=Users,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: Protected Users
+distinguishedName: CN=Protected Users,CN=Users,DC=corp,DC=example
+sAMAccountName: Protected Users
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BDQIAAA==
+whenCreated: 20200527054300.0Z
+member: CN=Zeynep Kaya (admin),OU=Admins,DC=corp,DC=example
+
+dn: CN=Administrators,CN=Builtin,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: Administrators
+distinguishedName: CN=Administrators,CN=Builtin,DC=corp,DC=example
+sAMAccountName: Administrators
+objectSid:: AQIAAAAAAAUgAAAAIAIAAA==
+whenCreated: 20200527054300.0Z
+adminCount: 1
+member: CN=Administrator,CN=Users,DC=corp,DC=example
+member: CN=Domain Admins,CN=Users,DC=corp,DC=example
+member: CN=Enterprise Admins,CN=Users,DC=corp,DC=example
+
+dn: CN=Account Operators,CN=Builtin,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: Account Operators
+distinguishedName: CN=Account Operators,CN=Builtin,DC=corp,DC=example
+sAMAccountName: Account Operators
+objectSid:: AQIAAAAAAAUgAAAAJAIAAA==
+whenCreated: 20200527054300.0Z
+adminCount: 1
+member: CN=Helpdesk 1,OU=IT,DC=corp,DC=example
+
+dn: CN=Backup Operators,CN=Builtin,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: Backup Operators
+distinguishedName: CN=Backup Operators,CN=Builtin,DC=corp,DC=example
+sAMAccountName: Backup Operators
+objectSid:: AQIAAAAAAAUgAAAAJwIAAA==
+whenCreated: 20200527054300.0Z
+adminCount: 1
+member: CN=Backup Service,OU=Service Accounts,DC=corp,DC=example
+
+dn: CN=Print Operators,CN=Builtin,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: Print Operators
+distinguishedName: CN=Print Operators,CN=Builtin,DC=corp,DC=example
+sAMAccountName: Print Operators
+objectSid:: AQIAAAAAAAUgAAAAJgIAAA==
+whenCreated: 20200527054300.0Z
+adminCount: 1
+
+dn: CN=IT-Tier0,OU=Groups,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: IT-Tier0
+distinguishedName: CN=IT-Tier0,OU=Groups,DC=corp,DC=example
+sAMAccountName: IT-Tier0
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BFAUAAA==
+whenCreated: 20200527054300.0Z
+adminCount: 1
+member:: Q049QWhtZXQgS2/DpyAoYWRtaW4pLE9VPUFkbWlucyxEQz1jb3JwLERDPWV4YW1wbGU
+ =
+member: CN=Tier0-Ops,OU=Groups,DC=corp,DC=example
+memberOf: CN=Domain Admins,CN=Users,DC=corp,DC=example
+memberOf: CN=Tier0-Ops,OU=Groups,DC=corp,DC=example
+
+dn: CN=Tier0-Ops,OU=Groups,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: Tier0-Ops
+distinguishedName: CN=Tier0-Ops,OU=Groups,DC=corp,DC=example
+sAMAccountName: Tier0-Ops
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BFQUAAA==
+whenCreated: 20200527054300.0Z
+adminCount: 1
+member: CN=IT-Tier0,OU=Groups,DC=corp,DC=example
+member:: Q049QnVyYWsgxZ5lbixPVT1BZG1pbnMsREM9Y29ycCxEQz1leGFtcGxl
+memberOf: CN=IT-Tier0,OU=Groups,DC=corp,DC=example
+
+dn: CN=Sales,OU=Groups,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: Sales
+distinguishedName: CN=Sales,OU=Groups,DC=corp,DC=example
+sAMAccountName: Sales
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BFgUAAA==
+whenCreated: 20200527054300.0Z
+member:: Q049QXnFn2UgWcSxbG1heixPVT1TdGFmZixEQz1jb3JwLERDPWV4YW1wbGU=
+member: CN=Mehmet Demir,OU=Staff,DC=corp,DC=example
+member: CN=Deniz Yurt,OU=Staff,DC=corp,DC=example
+
+dn: CN=SQL Admins,OU=Groups,DC=corp,DC=example
+changetype: add
+objectClass: top
+objectClass: group
+cn: SQL Admins
+distinguishedName: CN=SQL Admins,OU=Groups,DC=corp,DC=example
+sAMAccountName: SQL Admins
+objectSid:: AQUAAAAAAAUVAAAAx/f+13x3VciUWs4BFwUAAA==
+whenCreated: 20200527054300.0Z
+member: CN=SQL Service,OU=Service Accounts,DC=corp,DC=example
+member:: Q049Q2FuIMOWenTDvHJrLE9VPVN0YWZmLERDPWNvcnAsREM9ZXhhbXBsZQ==

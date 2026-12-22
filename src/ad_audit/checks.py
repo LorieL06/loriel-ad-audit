@@ -38,6 +38,7 @@ class Finding:
             "object": self.principal.label,
             "kind": self.principal.kind,
             "dn": self.principal.dn,
+            "uac_flags": self.principal.flags if self.principal.kind != GROUP else [],
             "detail": self.detail,
             "remediation": check.remediation,
         }

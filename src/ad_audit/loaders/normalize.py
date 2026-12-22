@@ -62,7 +62,10 @@ def canonical_attributes(record: Mapping[str, object]) -> dict[str, list[object]
 
 
 def detect_kind(attributes: Mapping[str, list[object]]) -> str | None:
-    classes = {str(value).lower() for value in attributes.get("objectclass", [])}
+    classes = {
+        (value.decode("utf-8", "replace") if isinstance(value, bytes) else str(value)).lower()
+        for value in attributes.get("objectclass", [])
+    }
     if "computer" in classes:
         return COMPUTER
     if "group" in classes:

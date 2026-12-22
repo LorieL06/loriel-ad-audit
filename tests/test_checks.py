@@ -154,20 +154,21 @@ def test_protocol_transition():
     to_dc = principal(
         "web", uac=N | UAC.TRUSTED_TO_AUTH_FOR_DELEGATION, delegate_to=["ldap/DC01.corp.example/corp.example"]
     )
-    to_dc_short = principal("web2", uac=N | UAC.TRUSTED_TO_AUTH_FOR_DELEGATION, delegate_to=["cifs/dc01"])
+    dc2 = principal("DC02$", kind="computer", uac=UAC.SERVER_TRUST_ACCOUNT)
+    to_dc_short = principal("web2", uac=N | UAC.TRUSTED_TO_AUTH_FOR_DELEGATION, delegate_to=["cifs/dc02"])
     to_app = principal(
         "APP$", kind="computer", uac=WS | UAC.TRUSTED_TO_AUTH_FOR_DELEGATION, delegate_to=["http/app:8080"]
     )
     no_targets = principal("odd", uac=N | UAC.TRUSTED_TO_AUTH_FOR_DELEGATION)
     plain_constrained = principal("kcd", delegate_to=["http/app"])
-    result = summary(findings_for("ADA-011", dc, to_dc, to_dc_short, to_app, no_targets, plain_constrained))
+    result = summary(findings_for("ADA-011", dc, dc2, to_dc, to_dc_short, to_app, no_targets, plain_constrained))
     assert result == [
         (
             "web",
             Severity.CRITICAL,
             "can impersonate users to ldap/DC01.corp.example/corp.example; target is a domain controller",
         ),
-        ("web2", Severity.CRITICAL, "can impersonate users to cifs/dc01; target is a domain controller"),
+        ("web2", Severity.CRITICAL, "can impersonate users to cifs/dc02; target is a domain controller"),
         ("APP$", Severity.HIGH, "can impersonate users to http/app:8080"),
         ("odd", Severity.HIGH, "can impersonate users to (no msDS-AllowedToDelegateTo)"),
     ]
@@ -250,6 +251,7 @@ def test_run_checks_selection_and_sorting():
         run_checks(ctx, only=["ADA-999"])
     data = findings[0].to_dict()
     assert data["check"] == "ADA-004" and data["severity"] == "high" and data["attack"] == "T1078.002"
+    assert data["uac_flags"] == ["PASSWD_NOTREQD", "NORMAL_ACCOUNT", "DONT_EXPIRE_PASSWORD"]
 
 
 def test_severity_parse():

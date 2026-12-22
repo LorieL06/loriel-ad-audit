@@ -185,3 +185,8 @@ def test_duplicate_objects_are_merged():
     user = directory.users[0]
     assert user.member_of == ["CN=g1,DC=x", "CN=g2,DC=x"]
     assert user.admin_count == 1
+
+
+def test_parse_json_strips_bom():
+    _, principals = parse_json('\ufeff[{"DistinguishedName": "CN=a,DC=x", "ObjectClass": "user"}]', "bom.json")
+    assert principals[0].sam is None and principals[0].label == "a"
